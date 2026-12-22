@@ -9,7 +9,7 @@ Ideias · Código · Resultados
 
 ## Por que não vejo o código aqui?
 
-Todos os meus sistemas rodam em produção, com dados reais de empresas e clientes. Por segurança e confidencialidade, **o código-fonte fica em repositórios privados**.
+Por segurança e confidencialidade, **o código-fonte dos meus projetos fica em repositórios privados**.
 
 Esta página mostra **o que eu construo, para quem e com quais tecnologias**. Quer ver um sistema funcionando? **Demonstração ao vivo sob solicitação:** [fale comigo](https://metamorph.com.br/orcamento).
 
